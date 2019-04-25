@@ -2,12 +2,10 @@ This is a sample of report gathered by MariaDB.
 
 [Public stats](https://mariadb.org/feedback_plugin/), [Feedback plugin](https://mariadb.com/kb/en/mariadb/feedback-plugin/)
 
-```
-$ mysql -e 'select * from information_schema.feedback' > report.txt
+```shell
+$ mysql -e 'SELECT * FROM information_schema.feedback' > report.txt
 $ curl -F data=@report.txt https://mariadb.org/feedback_plugin/post
 ```
-
-
 
 ```
 VARIABLE_NAME	VARIABLE_VALUE
